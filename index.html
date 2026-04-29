@@ -4,8 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>코스닥 150 예측</title>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#1e40af">
 <style>
 :root {
   --bg: #f1f5f9; --card: #ffffff; --border: #e2e8f0;
@@ -297,7 +295,7 @@ footer { text-align: center; padding: 24px; font-size: 12px; color: var(--muted)
     <h1>코스닥 150 예측</h1>
     <div class="meta">
       <span>정기변경 + 수시변경 분석</span>
-      <span>생성: 2026-04-21 00:53</span>
+      <span>생성: 2026-04-29 23:47</span>
     </div>
   </div>
 </header>
@@ -459,7 +457,7 @@ let sortKey = 'mc', sortAsc = false;
 let filterSector = '', filterStatus = '', filterSearch = '', viewMode = 'all';
 let haltSortKey = 'trading_days', haltSortAsc = false;
 let haltFilterStatus = 'all', haltFilterLen = 'all', haltSearch = '';
-const TODAY = '2026-04-21';
+const TODAY = '2026-04-29';
 
 // HALTS에 종목명 붙이기 (PERIODS 데이터에서 역방향 매핑)
 const nameMap = {};
@@ -1033,11 +1031,6 @@ function renderTable() {
 document.getElementById('periodSection').style.display = '';
 document.getElementById('haltSection').classList.remove('active');
 renderAll();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js');
-}
 </script>
 </body>
 </html>
